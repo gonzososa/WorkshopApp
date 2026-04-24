@@ -6,13 +6,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \ 
     FLASK_APP=app \
     FLASK_RUN_HOST=0.0.0.0 \
-    FLASK_RUN_PORT=5000 \
-    DB_HOST=postgres \
-    DB_PORT=5432 \
-    DB_NAME=workshopapp \
-    DB_USER=postgres \
-    DB_PASSWORD=postgres
-
+    FLASK_RUN_PORT=5000
+    
 COPY requirements.txt .
 RUN python -m pip install --no-cache-dir -r requirements.txt
 
