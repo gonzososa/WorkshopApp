@@ -13,7 +13,7 @@ pip install -r requirements.txt
 ## 2. Start PostgreSQL in a container
 
 ```powershell
-docker compose up -d postgres
+docker run -d -p 5432:5432 -e POSTGRES_PASSWORD=postgres postgres:16
 ```
 
 ## 3. Initialize schema and seed data
